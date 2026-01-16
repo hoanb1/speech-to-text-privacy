@@ -16,4 +16,4 @@ This repository is configured for GitHub Pages hosting to provide a stable URL f
 
 ## Contact
 
-For questions about this privacy policy, contact: privacy@speechtotext.app
+For questions about this privacy policy, contact: app@hmt.asia
